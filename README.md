@@ -49,7 +49,7 @@ npm run evidence         # re-reproduce every reported bug and refresh evidence/
 npm run typecheck
 ```
 
-Last full run (20 Dec 2026, headless Chromium 161): **32 passed, 1 skipped (campaign send – see Known blockers)**.
+Last full run (20 Dec 2026, headless Chromium 161): **33 passed, 1 skipped (campaign send – see Known blockers)**.
 Traces, videos and screenshots are kept for failures under `test-results/`.
 
 ## 4. How the suite is built
