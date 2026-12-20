@@ -1,0 +1,35 @@
+name: Playwright suite
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ZEN_BASE_URL: https://app.beta.serri.co.in
+      ZEN_API_URL: https://api.beta.serri.co.in
+      ZEN_USERNAME: ${{ secrets.ZEN_USERNAME }}
+      ZEN_PASSWORD: ${{ secrets.ZEN_PASSWORD }}
+      CANDIDATE_ID: Vishnu
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run typecheck
+      - run: npm test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: playwright-report
+          path: |
+            playwright-report
+            test-results
+          retention-days: 14

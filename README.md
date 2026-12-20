@@ -52,6 +52,12 @@ npm run typecheck
 Last full run (20 Dec 2026, headless Chromium 161): **33 passed, 1 skipped (campaign send – see Known blockers)**.
 Traces, videos and screenshots are kept for failures under `test-results/`.
 
+### Continuous integration
+
+`.github/workflows/playwright.yml` runs type-check + the full suite on every push to `main` and on demand
+(workflow_dispatch) against the beta environment, with the HTML report and traces uploaded as artifacts.
+It reads the credentials from the repository secrets `ZEN_USERNAME` and `ZEN_PASSWORD`; nothing is in the code.
+
 ## 4. How the suite is built
 
 * **Auth once, reuse everywhere** – `tests/auth.setup.ts` logs in through the real form and stores the
