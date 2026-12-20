@@ -1,0 +1,24 @@
+{
+  "bug": "BUG-02",
+  "captured_at": "2026-12-20T14:57:34.579Z",
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "API request failed: {message: You don't have permission to view chats., status: 403, url: /api/v1/account/6a3ba7b55816ffbdb710406d/agents, method: get, data: Object}",
+    "Error fetching agents for settings: X",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "API request failed: {message: insufficient permissions, status: 403, url: /api/v2/account/6a3ba7b55816ffbdb710406d/overview, method: get, data: Object}",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "WebSocket connection to 'wss://live.beta.serri.co.in/ws' failed: Error during WebSocket handshake: Unexpected response code: 403",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "API request failed: {message: You don't have permission to view chats., status: 403, url: /api/v1/account/6a3ba7b55816ffbdb710406d/agents, method: get, data: Object}",
+    "Error fetching agents for settings: X",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "API request failed: {message: insufficient permissions, status: 403, url: /api/v2/account/6a3ba7b55816ffbdb710406d/overview, method: get, data: Object}",
+    "WebSocket connection to 'wss://live.beta.serri.co.in/ws' failed: Error during WebSocket handshake: Unexpected response code: 403",
+    "WebSocket connection to 'wss://live.beta.serri.co.in/ws' failed: Error during WebSocket handshake: Unexpected response code: 403",
+    "WebSocket connection to 'wss://live.beta.serri.co.in/ws' failed: Error during WebSocket handshake: Unexpected response code: 403"
+  ],
+  "network": [],
+  "url": "https://app.beta.serri.co.in/campaigns/create?step=select-template",
+  "selectable_templates": []
+}

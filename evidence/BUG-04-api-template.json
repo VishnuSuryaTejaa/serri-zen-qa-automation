@@ -1,0 +1,22 @@
+{
+  "bug": "BUG-04",
+  "captured_at": "2026-12-20T14:57:48.040Z",
+  "console_errors": [
+    "WebSocket connection to 'wss://live.beta.serri.co.in/ws' failed: Error during WebSocket handshake: Unexpected response code: 403",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "API request failed: {message: insufficient permissions, status: 403, url: /api/v2/account/6a3ba7b55816ffbdb710406d/overview, method: get, data: Object}",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "API request failed: {message: insufficient permissions, status: 403, url: /api/v2/account/6a3ba7b55816ffbdb710406d/overview, method: get, data: Object}",
+    "WebSocket connection to 'wss://live.beta.serri.co.in/ws' failed: Error during WebSocket handshake: Unexpected response code: 403"
+  ],
+  "network": [],
+  "url": "https://app.beta.serri.co.in/template-message/my-template?search_template_list=vishnu_explore_tpl_a1",
+  "template": {
+    "name": "vishnu_explore_tpl_a1",
+    "text": "Hello {{1}}, your order {{2}} is confirmed. Thanks from Vishnu QA.",
+    "sample_text": "Hello [Vishnu], your order [ORD-1001] is confirmed. Thanks from Vishnu QA.",
+    "status": "FAILED"
+  },
+  "preview_text_seen": "vishnu_explore_tpl_a1\n|\nText\nFailed\nEdit\nPreview\nVersion history\nVerified Name\nHello Sample 1, your order Sample 2 is confirmed. Thanks from Vishnu QA.\nClose"
+}

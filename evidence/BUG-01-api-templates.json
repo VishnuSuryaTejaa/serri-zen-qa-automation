@@ -1,0 +1,82 @@
+{
+  "bug": "BUG-01",
+  "captured_at": "2026-12-20T14:57:23.753Z",
+  "console_errors": [
+    "WebSocket connection to 'wss://live.beta.serri.co.in/ws' failed: Error during WebSocket handshake: Unexpected response code: 403",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "API request failed: {message: insufficient permissions, status: 403, url: /api/v2/account/6a3ba7b55816ffbdb710406d/overview, method: get, data: Object}",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "API request failed: {message: insufficient permissions, status: 403, url: /api/v2/account/6a3ba7b55816ffbdb710406d/overview, method: get, data: Object}",
+    "WebSocket connection to 'wss://live.beta.serri.co.in/ws' failed: Error during WebSocket handshake: Unexpected response code: 403",
+    "WebSocket connection to 'wss://live.beta.serri.co.in/ws' failed: Error during WebSocket handshake: Unexpected response code: 403",
+    "WebSocket connection to 'wss://live.beta.serri.co.in/ws' failed: Error during WebSocket handshake: Unexpected response code: 403"
+  ],
+  "network": [
+    {
+      "method": "POST",
+      "url": "https://api.beta.serri.co.in/api/v2/templates/create-template",
+      "status": 201,
+      "body": {
+        "data": {
+          "id": "6b27ecdc618419bc0258ab25",
+          "project_ids": [
+            "6a6b991c43d19a4bdbf7d74c"
+          ],
+          "template_group_id": "000000000000000000000000",
+          "source_template_id": "000000000000000000000000",
+          "name": "vishnu_evidence_mxvyzizp6me3",
+          "label": "vishnu_evidence_mxvyzizp6me3",
+          "category": "UTILITY",
+          "status": "CREATING",
+          "type": "TEXT",
+          "language": "en",
+          "text": "Evidence template {{1}} from Vishnu QA.",
+          "sample_text": "Evidence template [run] from Vishnu QA.",
+          "message_action_type": "All",
+          "created_at": "2026-12-20T14:57:32.313470413Z",
+          "updated_at": "2026-12-20T14:57:32.313470413Z",
+          "quality_rating": "UNKNOWN",
+          "last_synced_at": "0001-01-01T00:00:00Z",
+          "submission_enqueued_at": "0001-01-01T00:00:00Z",
+          "submission_started_at": "0001-01-01T00:00:00Z",
+          "submission_completed_at": "0001-01-01T00:00:00Z",
+          "created_by": "6a646db358884a3a0e040e4e",
+          "review_state": "",
+          "is_starred": false
+        },
+        "message": "Template created successfully, processing Meta submission in background"
+      }
+    }
+  ],
+  "url": "https://api.beta.serri.co.in/api/v2/template/account/6a3ba7b55816ffbdb710406d?limit=100&search=vishnu",
+  "status_breakdown": {
+    "FAILED": 4
+  },
+  "templates": [
+    {
+      "name": "vishnu_evidence_mxvyzizp6me3",
+      "status": "FAILED",
+      "rejected_reason": "[190/0] Token not authorized for this business account",
+      "created_at": "2026-12-20T14:57:32.313Z"
+    },
+    {
+      "name": "vishnu_dup_mxvyjx6n8711",
+      "status": "FAILED",
+      "rejected_reason": "[190/0] Token not authorized for this business account",
+      "created_at": "2026-12-20T14:47:45.729Z"
+    },
+    {
+      "name": "vishnu_tpl_mxvyjx6n8711",
+      "status": "FAILED",
+      "rejected_reason": "[190/0] Token not authorized for this business account",
+      "created_at": "2026-12-20T14:47:31.688Z"
+    },
+    {
+      "name": "vishnu_explore_tpl_a1",
+      "status": "FAILED",
+      "rejected_reason": "[190/0] Token not authorized for this business account",
+      "created_at": "2026-12-20T14:29:02.68Z"
+    }
+  ]
+}

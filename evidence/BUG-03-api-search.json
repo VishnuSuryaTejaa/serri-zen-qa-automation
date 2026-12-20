@@ -1,0 +1,60 @@
+{
+  "bug": "BUG-03",
+  "captured_at": "2026-12-20T14:57:44.620Z",
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "API request failed: {message: insufficient permissions, status: 403, url: /api/v2/account/6a3ba7b55816ffbdb710406d/overview, method: get, data: Object}",
+    "WebSocket connection to 'wss://live.beta.serri.co.in/ws' failed: Error during WebSocket handshake: Unexpected response code: 403",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "API request failed: {message: insufficient permissions, status: 403, url: /api/v2/account/6a3ba7b55816ffbdb710406d/overview, method: get, data: Object}",
+    "WebSocket connection to 'wss://live.beta.serri.co.in/ws' failed: Error during WebSocket handshake: Unexpected response code: 403"
+  ],
+  "network": [],
+  "contact": {
+    "name": "Vishnu_Evidence_MixedCase_mxvyzizp6me3",
+    "phone": "9778665520"
+  },
+  "ui_totals": {
+    "by_exact_name": 0,
+    "by_phone": 1
+  },
+  "api_by_name": {
+    "request": {
+      "page": 1,
+      "limit": 25,
+      "sortBy": "",
+      "sortOrder": "",
+      "filters": [],
+      "filter_match_mode": "all",
+      "search": "Vishnu_Evidence_MixedCase_mxvyzizp6me3",
+      "search_values": []
+    },
+    "status": 200,
+    "pagination": {
+      "page": 1,
+      "limit": 25,
+      "total": 0,
+      "total_pages": 0
+    }
+  },
+  "api_by_phone": {
+    "request": {
+      "page": 1,
+      "limit": 25,
+      "sortBy": "",
+      "sortOrder": "",
+      "filters": [],
+      "filter_match_mode": "all",
+      "search": "9778665520",
+      "search_values": []
+    },
+    "status": 200,
+    "pagination": {
+      "page": 1,
+      "limit": 25,
+      "total": 1,
+      "total_pages": 1
+    }
+  }
+}

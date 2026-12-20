@@ -1,0 +1,20 @@
+{
+  "bug": "BUG-11",
+  "captured_at": "2026-12-20T14:58:41.766Z",
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "API request failed: {message: insufficient permissions, status: 403, url: /api/v2/account/6a3ba7b55816ffbdb710406d/overview, method: get, data: Object}",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "WebSocket connection to 'wss://live.beta.serri.co.in/ws' failed: Error during WebSocket handshake: Unexpected response code: 403",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "API request failed: {message: insufficient permissions, status: 403, url: /api/v2/account/6a3ba7b55816ffbdb710406d/overview, method: get, data: Object}",
+    "WebSocket connection to 'wss://live.beta.serri.co.in/ws' failed: Error during WebSocket handshake: Unexpected response code: 403"
+  ],
+  "network": [],
+  "url": "https://app.beta.serri.co.in/people/contacts?q=surnamemxvz17mv",
+  "contact": "Vishnu_evidence_mxvyzizp6me3 surnamemxvz17mv",
+  "totals": {
+    "full_name": 1,
+    "surname_only": 0
+  }
+}
