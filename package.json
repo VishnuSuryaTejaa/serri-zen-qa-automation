@@ -1,0 +1,21 @@
+{
+  "name": "serri-zen-qa-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright end-to-end and API test suite for the Serri Zen Dashboard (QA Tester Intern assignment)",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui-flows": "playwright test --project=chromium",
+    "test:api": "playwright test --project=api",
+    "test:headed": "playwright test --project=chromium --headed",
+    "report": "playwright show-report",
+    "evidence": "playwright test --config=evidence/playwright.evidence.config.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.1.2"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+.env
+test-results/
+playwright-report/
+blob-report/
+playwright/.auth/
+.DS_Store
+recon/
+data/unique_phone_numbers_16838.csv
