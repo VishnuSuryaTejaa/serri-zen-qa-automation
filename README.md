@@ -54,9 +54,10 @@ Traces, videos and screenshots are kept for failures under `test-results/`.
 
 ### Continuous integration
 
-`.github/workflows/playwright.yml` runs type-check + the full suite on every push to `main` and on demand
-(workflow_dispatch) against the beta environment, with the HTML report and traces uploaded as artifacts.
-It reads the credentials from the repository secrets `ZEN_USERNAME` and `ZEN_PASSWORD`; nothing is in the code.
+`.github/workflows/playwright.yml` runs type-check + the full suite on demand (Actions > "Playwright suite" >
+Run workflow) against the beta environment and uploads the HTML report and traces as artifacts.
+It reads the credentials from the repository secrets `ZEN_USERNAME` and `ZEN_PASSWORD`, which must be
+created first; nothing is in the code.
 
 ## 4. How the suite is built
 
